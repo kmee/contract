@@ -1,2 +1,1 @@
-odoo-test-helper
-odoo-addon-sale_isolated_quotation @ git+https://github.com/kmee/sale-workflow@18.0-mig-sale_isolated_quotation#subdirectory=setup/sale_isolated_quotation
+odoo-addon-sale_isolated_quotation @ git+https://github.com/kmee/sale-workflow@18.0-mig-sale_isolated_quotation#subdirectory=sale_isolated_quotation
